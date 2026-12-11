@@ -1,3 +1,3 @@
 # Hello, private blog
 
-CLI test — written via GitHub API.
+CLI test v2 — updated via CLI.
